@@ -1,0 +1,38 @@
+{
+  "name": "@kt/cli",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Kt CLI: new, serve, build, make:* commands",
+  "bin": {
+    "kt": "dist/bin/kt.js"
+  },
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "files": ["dist", "scaffold"],
+  "scripts": {
+    "build": "node ../../build.mjs"
+  },
+  "dependencies": {
+    "@kt/jsx": "^1.0.0",
+    "@kt/static-optimize": "^1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ranieshita813-debug/kt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ranieshita813-debug/kt/issues"
+  },
+  "homepage": "https://github.com/ranieshita813-debug/kt#readme",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "kt",
+    "cli",
+    "scaffolding",
+    "server"
+  ],
+  "devDependencies": {}
+}

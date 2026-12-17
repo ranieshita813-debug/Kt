@@ -1,0 +1,20 @@
+{
+  "name": "kt-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Kt Framework demo application",
+  "scripts": {
+    "dev": "node ../../server.demo.mjs",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@kt/core": "workspace:*",
+    "@kt/client": "workspace:*",
+    "@kt/view": "workspace:*",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

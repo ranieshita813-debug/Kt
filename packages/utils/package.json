@@ -1,0 +1,30 @@
+{
+  "name": "@kt/utils",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Kt utility toolkit: objects, arrays, strings, async helpers, dates",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "node ../../build.mjs"
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ranieshita813-debug/kt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ranieshita813-debug/kt/issues"
+  },
+  "homepage": "https://github.com/ranieshita813-debug/kt#readme",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "kt",
+    "utils",
+    "utilities"
+  ]
+}

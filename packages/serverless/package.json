@@ -1,0 +1,43 @@
+{
+  "name": "@kt/serverless",
+  "version": "1.0.0",
+  "description": "Serverless adapters for the Kt framework: run @kt/core Server on AWS Lambda, Vercel, Netlify, Cloudflare Workers and Google Cloud Functions.",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/src/index.js",
+      "types": "./dist/src/index.d.ts"
+    }
+  },
+  "dependencies": {
+    "@kt/core": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ranieshita813-debug/kt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ranieshita813-debug/kt/issues"
+  },
+  "homepage": "https://github.com/ranieshita813-debug/kt#readme",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "kt",
+    "serverless",
+    "lambda",
+    "vercel",
+    "netlify",
+    "cloudflare"
+  ],
+  "files": [
+    "dist"
+  ]
+}

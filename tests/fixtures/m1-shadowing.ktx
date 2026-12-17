@@ -1,0 +1,10 @@
+import { $state } from 'kt'
+
+export function Shadow() {
+  let count = $state(0)
+  const inner = () => {
+    const count = 5
+    return count
+  }
+  return <button onClick={() => count++}>{count}</button>
+}

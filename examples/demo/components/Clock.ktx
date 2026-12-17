@@ -1,0 +1,23 @@
+/**
+ * Clock component — demonstrates $effect and timers.
+ */
+
+import { $state, $effect } from 'kt'
+
+export function Clock() {
+  const time = $state(new Date().toLocaleTimeString())
+
+  $effect(() => {
+    const timer = setInterval(() => {
+      time = new Date().toLocaleTimeString()
+    }, 1000)
+    return () => clearInterval(timer)
+  })
+
+  return (
+    <div class="card">
+      <h3>🕐 Clock</h3>
+      <div class="clock-display">{time}</div>
+    </div>
+  )
+}

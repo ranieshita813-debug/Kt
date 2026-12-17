@@ -1,0 +1,6 @@
+import { $ref, $store } from 'kt'
+export function App() {
+  const r = $ref()
+  const s = $store({ count: 0 })
+  return <div ref={r} />
+}

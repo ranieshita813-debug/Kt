@@ -1,0 +1,10 @@
+{
+  "m1-unterminated-jsx.ktx": [
+    { "code": "KT17008", "messageContains": "no corresponding closing tag", "severity": "error" },
+    { "code": "KT1381", "messageContains": "Unexpected token", "severity": "error" },
+    { "code": "KT1005", "messageContains": "'</' expected", "severity": "error" }
+  ],
+  "m1-bad-syntax.ktx": [
+    { "code": "KT1005", "messageContains": "',' expected", "severity": "error" }
+  ]
+}

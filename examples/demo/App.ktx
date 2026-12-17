@@ -1,0 +1,48 @@
+/**
+ * Main App component — composes all demo components.
+ */
+
+import { Greeting } from './components/Greeting.ktx'
+import { TodoList } from './components/TodoList.ktx'
+import { Clock } from './components/Clock.ktx'
+import { $state } from 'kt'
+
+export function App() {
+  const tab = $state('greeting')
+
+  const tabs = [
+    { id: 'greeting', label: 'Greeting' },
+    { id: 'todo', label: 'Todo List' },
+    { id: 'clock', label: 'Clock' },
+  ]
+
+  return (
+    <div class="app">
+      <header class="app-header">
+        <h1>🚀 KT Framework Demo</h1>
+        <p>A TypeScript-native reactive UI framework</p>
+      </header>
+
+      <nav class="tabs">
+        {tabs.map((t) => (
+          <button
+            class={tab === t.id ? 'tab tab-active' : 'tab'}
+            onClick={() => (tab = t.id)}
+          >
+            {t.label}
+          </button>
+        ))}
+      </nav>
+
+      <main class="app-content">
+        {tab === 'greeting' && <Greeting name="Developer" />}
+        {tab === 'todo' && <TodoList />}
+        {tab === 'clock' && <Clock />}
+      </main>
+
+      <footer class="app-footer">
+        Built with KT Framework • {new Date().toLocaleDateString()}
+      </footer>
+    </div>
+  )
+}

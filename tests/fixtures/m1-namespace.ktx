@@ -1,0 +1,6 @@
+import * as kt from 'kt'
+
+export function Ns() {
+  let n = kt.$state(1)
+  return <div>{n}</div>
+}

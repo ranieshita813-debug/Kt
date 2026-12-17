@@ -1,0 +1,42 @@
+{
+  "name": "@kt/auth",
+  "version": "1.0.0",
+  "description": "Advanced authentication for Kt (JWT, sessions, RBAC, password reset, email verification)",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "type": "module",
+  "dependencies": {
+    "@kt/core": "^1.0.0",
+    "@kt/security": "^1.0.0",
+    "@kt/session": "^1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ranieshita813-debug/kt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ranieshita813-debug/kt/issues"
+  },
+  "homepage": "https://github.com/ranieshita813-debug/kt#readme",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "kt",
+    "auth",
+    "jwt",
+    "authentication",
+    "rbac",
+    "session"
+  ],
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "@kt/client",
+  "version": "1.0.0",
+  "description": "Kt client: React components and hooks for client-side apps (Auth, data fetching, UI). Built on @kt/fetch.",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "node ../../build.mjs"
+  },
+  "dependencies": {
+    "@kt/fetch": "^1.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ranieshita813-debug/kt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ranieshita813-debug/kt/issues"
+  },
+  "homepage": "https://github.com/ranieshita813-debug/kt#readme",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "kt",
+    "client",
+    "react",
+    "frontend"
+  ],
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.5.4"
+  }
+}

@@ -1,0 +1,5 @@
+import { $state } from 'kt'
+export function App() {
+  const items = $state([1])
+  return <ul>{items.value.map(i => <li>{i}</li>)}</ul>
+}

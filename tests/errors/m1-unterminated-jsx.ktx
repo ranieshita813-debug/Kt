@@ -1,0 +1,6 @@
+import { $state } from 'kt'
+
+export function Bad() {
+  let count = $state(0)
+  return <div>{count}   // unclosed JSX element
+}

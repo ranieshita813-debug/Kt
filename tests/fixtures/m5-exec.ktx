@@ -1,0 +1,10 @@
+import { $state } from 'kt'
+
+export function Greeting({ name }: { name: string }) {
+  return <div>Hello, {name}</div>
+}
+
+export function App() {
+  const who = $state('Ada')
+  return <Greeting name={who} />
+}

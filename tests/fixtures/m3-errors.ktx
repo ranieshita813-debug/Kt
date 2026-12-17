@@ -1,0 +1,10 @@
+import { $state, $derived } from 'kt'
+
+export function Bad() {
+  let count = $state(0)
+  const double = $derived(count * 2)
+  const { a } = double
+  double = 5
+  const x = count
+  return <div>{count}</div>
+}

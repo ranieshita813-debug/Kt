@@ -1,0 +1,22 @@
+/**
+ * Greeting component — demonstrates props and reactive state.
+ */
+
+import { $state } from 'kt'
+
+export function Greeting({ name = 'Guest' }: { name?: string }) {
+  const [isGreeted, setGreeted] = $state(false)
+
+  return (
+    <div class="card">
+      <h2>Hello, {name}!</h2>
+      <button
+        class={isGreeted ? 'btn btn-active' : 'btn'}
+        onClick={() => setGreeted(!isGreeted)}
+      >
+        {isGreeted ? 'Ungreet' : 'Greet'}
+      </button>
+      {isGreeted && <p>Nice to meet you, {name}! 👋</p>}
+    </div>
+  )
+}

@@ -1,0 +1,38 @@
+{
+  "name": "@kt/cache",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Kt cache: memory store with Redis adapter, tag-based invalidation",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    }
+  },
+  "files": ["dist"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ranieshita813-debug/kt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ranieshita813-debug/kt/issues"
+  },
+  "homepage": "https://github.com/ranieshita813-debug/kt#readme",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "kt",
+    "cache",
+    "redis",
+    "memory-cache"
+  ],
+  "scripts": {
+    "build": "node ../../build.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

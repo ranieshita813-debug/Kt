@@ -1,0 +1,12 @@
+import { $state, $derived, $effect } from 'kt'
+
+export function Counter({ start = 0 }: { start?: number }) {
+  let count = $state(start)
+  const double = $derived(count * 2)
+
+  $effect(() => {
+    console.log('count:', count.value, 'double:', double.value)
+  })
+
+  return <button onClick={() => count++}>{count} (double {double})</button>
+}

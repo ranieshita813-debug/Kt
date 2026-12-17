@@ -1,0 +1,5 @@
+import { $state } from 'kt'
+export function App() {
+  const ok = $state(true)
+  return <div>{ok ? <span>yes</span> : <span>no</span>}</div>
+}

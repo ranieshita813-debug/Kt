@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Stale build artifacts that leaked into cli/src (remove these files when possible)
+packages/cli/src/*.js
+packages/cli/src/*.d.ts
+packages/cli/src/*.map
+packages/cli/src/commands/*.js
+packages/cli/src/commands/*.d.ts
+packages/cli/src/commands/*.map
+packages/cli/bin/sss/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Scratch outputs
+*.out
+docs_cookies.txt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude Code session memories (private user config)
+.claude/
+
+# Scratch / dev output
+demo-run.log
+docs-run.log
+docs_cookies.txt
+server.mjs
+server.demo.mjs
+scaffold/

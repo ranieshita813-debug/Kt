@@ -1,0 +1,42 @@
+{
+  "name": "@kt/seo",
+  "version": "1.0.0",
+  "description": "SEO utilities for the Kt framework: meta tags, Open Graph, Twitter cards, JSON-LD, sitemap and robots.txt generation.",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/src/index.js",
+      "types": "./dist/src/index.d.ts"
+    }
+  },
+  "dependencies": {
+    "@kt/core": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ranieshita813-debug/kt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ranieshita813-debug/kt/issues"
+  },
+  "homepage": "https://github.com/ranieshita813-debug/kt#readme",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "kt",
+    "seo",
+    "meta-tags",
+    "open-graph",
+    "sitemap"
+  ],
+  "files": [
+    "dist"
+  ]
+}

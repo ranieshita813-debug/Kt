@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Node10",
+    "strict": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "sourceMap": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@kt/core": ["../packages/core/dist/src/index.d.ts"],
+      "@kt/view": ["../packages/view/dist/src/index.d.ts"],
+      "@kt/orm": ["../packages/orm/dist/src/index.d.ts"],
+      "@kt/jsx": ["../packages/jsx/dist/src/index.d.ts"],
+      "@kt/security": ["../packages/security/dist/src/index.d.ts"],
+      "@kt/session": ["../packages/session/dist/src/index.d.ts"],
+      "@kt/cache": ["../packages/cache/dist/src/index.d.ts"],
+      "@kt/client": ["../packages/client/dist/src/index.d.ts"],
+      "@kt/config": ["../packages/config/dist/src/index.d.ts"],
+      "@kt/hooks": ["../packages/hooks/dist/src/index.d.ts"],
+      "@kt/auth": ["../packages/auth/dist/src/index.d.ts"],
+      "@kt/policy": ["../packages/policy/dist/src/index.d.ts"],
+      "@kt/static": ["../packages/static/dist/src/index.d.ts"],
+      "@kt/seo": ["../packages/seo/dist/src/index.d.ts"],
+      "@kt/serverless": ["../packages/serverless/dist/src/index.d.ts"],
+      "@kt/static-optimize": ["../packages/static-optimize/dist/src/index.d.ts"],
+      "@kt/cli": ["../packages/cli/dist/src/index.d.ts"]
+    }
+  },
+  "include": ["web/**/*.tsx", "web/**/*.ts", "routes/**/*.ts", "app/**/*.ts", "models/**/*.ts", "config/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}

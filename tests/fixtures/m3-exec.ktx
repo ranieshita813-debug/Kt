@@ -1,0 +1,8 @@
+import { $state, $derived } from 'kt'
+
+export function makeCounter() {
+  let n = $state(0)
+  const d = $derived(n * 2)
+  n = 3
+  return { n: n, d: d }
+}

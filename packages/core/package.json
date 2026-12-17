@@ -1,0 +1,39 @@
+{
+  "name": "@kt/core",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Kt core: HTTP server, request/response, router, middleware pipeline",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "node ../../build.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ranieshita813-debug/kt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ranieshita813-debug/kt/issues"
+  },
+  "homepage": "https://github.com/ranieshita813-debug/kt#readme",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "kt",
+    "http",
+    "server",
+    "router",
+    "framework"
+  ],
+  "dependencies": {},
+  "devDependencies": {}
+}

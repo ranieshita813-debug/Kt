@@ -1,0 +1,6 @@
+import { $mount, $unmount } from 'kt'
+export function App() {
+  $mount(() => {})
+  $unmount(() => {})
+  return <div />
+}
