@@ -50,7 +50,7 @@ export default (async (_req, res)=>{
                     }),
                     /*#__PURE__*/ _jsx("p", {
                         className: "lead",
-                        children: "Fast, secure, full-stack Node.js — Next.js SSR + Laravel ORM/CLI."
+                        children: "Fast, secure, full-stack Node.js — SSR, ORM, and CLI."
                     }),
                     /*#__PURE__*/ _jsx("div", {
                         className: "post-grid",

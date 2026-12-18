@@ -1,7 +1,7 @@
 {
   "name": "@kt/policy",
   "version": "1.0.0",
-  "description": "Authorization policies and gate for Kt (Laravel-style)",
+  "description": "Authorization policies and gate for Kt",
   "main": "dist/src/index.js",
   "types": "dist/src/index.d.ts",
   "type": "module",

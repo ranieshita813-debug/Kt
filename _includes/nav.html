@@ -1,0 +1,47 @@
+<!-- Sidebar navigation -->
+<nav class="sidebar-nav">
+  {% assign nav = site.navigation %}
+  {% for group in nav %}
+    <div class="nav-group">
+      <h3 class="nav-group-title">{{ group.label }}</h3>
+      <ul>
+        {% for item in group.items %}
+          <li>
+            <a
+              href="{{ item.url | relative_url }}"
+              class="nav-link{% if page.url == item.url %} nav-link--active{% endif %}"
+            >
+              {{ item.title }}
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  {% endfor %}
+
+  <!-- Extra pages discovered from docs collection -->
+  <div class="nav-group">
+    <h3 class="nav-group-title">Reference</h3>
+    <ul>
+      {% assign sorted = site.docs | sort: "path" %}
+      {% for doc in sorted %}
+        {% assign found = false %}
+        {% for group in nav %}
+          {% for item in group.items %}
+            {% if item.url == doc.url %}{% assign found = true %}{% endif %}
+          {% endfor %}
+        {% endfor %}
+        {% unless found %}
+          <li>
+            <a
+              href="{{ doc.url | relative_url }}"
+              class="nav-link{% if page.url == doc.url %} nav-link--active{% endif %}"
+            >
+              {{ doc.title | default: doc.name }}
+            </a>
+          </li>
+        {% endunless %}
+      {% endfor %}
+    </ul>
+  </div>
+</nav>

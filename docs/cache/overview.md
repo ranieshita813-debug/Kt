@@ -1,3 +1,8 @@
+---
+title: Caching
+description: Memory store with Redis adapter support.
+---
+
 # Caching
 
 Kt includes a cache manager with memory store (default) and Redis adapter support.

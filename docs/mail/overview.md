@@ -1,3 +1,8 @@
+---
+title: Mail
+description: Pluggable mail transports and Mailable classes.
+---
+
 # Mail — `@kt/mail`
 
 Pluggable mail transport and `Mailable` classes. Dependency-free — works in

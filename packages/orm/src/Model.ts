@@ -2,7 +2,7 @@ import { QueryBuilder } from './QueryBuilder.js';
 import type { Connection } from './Connection.js';
 
 /**
- * Active-record Model base class (Eloquent-inspired).
+ * Active-record Model base class.
  * Subclasses define `table`, `fillable`, and `primaryKey`.
  */
 export class Model {

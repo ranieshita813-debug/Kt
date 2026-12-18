@@ -1,22 +1,27 @@
+---
+title: Introduction
+description: Get to know the Kt framework.
+---
+
 # Introduction to Kt
 
-**Kt** is a fast, secure, full-stack Node.js web framework built for large-scale projects. It combines the best ideas from Next.js (SSR, file-based routing) and Laravel (Eloquent ORM, MVC structure, artisan CLI) into a single, cohesive, TypeScript-native framework.
+**Kt** is a fast, secure, full-stack Node.js web framework built for large-scale projects. It brings SSR, file-based routing, an active-record ORM, and a scaffolding CLI together in a single, cohesive, TypeScript-native framework.
 
 ## Philosophy
 
 - **Fastest**: Minimal runtime overhead, dependency-light core, streaming SSR
 - **Secure-by-default**: Auto-escaped output, parameterized queries, CSRF protection, secure headers
-- **Enterprise-scale**: Designed for large codebases with MVC architecture, dependency injection, and modular packages
-- **Developer-friendly**: Artisan-like CLI, intuitive APIs, excellent TypeScript support
+- **Enterprise-scale**: Designed for large codebases with modular packages and clean separation of concerns
+- **Developer-friendly**: Intuitive CLI, clear APIs, excellent TypeScript support
 
 ## Core Features
 
 | Feature | Description |
 |---------|-------------|
-| ⚡ **SSR** | React.js server-side rendering with streaming support |
-| 📁 **File-based Routing** | Auto-discover routes from `pages/` directory |
-| 🗄️ **Eloquent ORM** | Active-record models, fluent query builder, migrations |
-| 🔧 **Artisan CLI** | `kt new`, `kt serve`, `kt make:model`, `kt migrate`, and more |
+| ⚡ **SSR** | React server-side rendering with streaming support |
+| 📁 **File-based Routing** | Auto-discover routes from the `pages/` directory |
+| 🗄️ **ORM** | Active-record models, fluent query builder, migrations |
+| 🔧 **CLI** | `kt new`, `kt serve`, `kt make:model`, `kt migrate`, and more |
 | 🔒 **Security by Default** | CSRF, CORS, rate limiting, XSS prevention, SQL injection protection |
 | 🍪 **Sessions** | Encrypted, signed cookies with Web Crypto |
 | ⚙️ **Config** | Env-based typed configuration |

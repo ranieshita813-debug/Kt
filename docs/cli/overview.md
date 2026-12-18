@@ -1,6 +1,11 @@
+---
+title: CLI Commands
+description: Kt CLI reference for scaffolding and managing apps.
+---
+
 # CLI Commands
 
-Kt includes an artisan-like command-line interface for scaffolding and managing your application.
+Kt includes a command-line interface for scaffolding and managing your application.
 
 ## Available Commands
 

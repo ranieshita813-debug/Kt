@@ -1,6 +1,6 @@
 # Kt Framework Security Audit — Remediation Report
 
-**Target:** `packages/*` source of the Kt framework (Node.js/web, Next.js SSR + Laravel-inspired ORM/CLI)
+**Target:** `packages/*` source of the Kt framework (Node.js/web, Kt SSR + ORM/CLI)
 **Version:** `kt-framework@1.0.0`, Node v24.22.3
 **Status:** ✅ All audit findings remediated; build clean (0 diagnostics); 42/42 verification checks pass.
 
@@ -46,7 +46,7 @@ All findings from the security audit have been fixed. In addition, three new pac
 - Middleware: `authMiddleware`, `guestMiddleware`, `roleMiddleware`, `permissionMiddleware`, `emailVerifiedMiddleware`, `initAuthMiddleware`.
 - CLI: `kt make:auth <Controller>` scaffolds controller, routes, middleware, config.
 
-### `@kt/policy` — authorization (Laravel-style Gate + policies)
+### `@kt/policy` — authorization (Gate + policies)
 `packages/policy/` — resource policies + global abilities.
 - `Gate` with `allows`/`denies`/`any`/`none`/`inspect`.
 - `Policy` base class (view/create/update/delete/restore/forceDelete + arbitrary abilities).

@@ -1,3 +1,8 @@
+---
+title: Routing
+description: Programmatic and file-based routing in Kt.
+---
+
 # Routing
 
 Kt supports two routing modes: **programmatic** and **file-based**. You can use both in the same application.

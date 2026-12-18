@@ -8,7 +8,7 @@
 <h1 align="center">Kt</h1>
 
 <p align="center">
-  A fast, secure, full-stack Node.js web framework — Next.js-style SSR and routing with a Laravel-inspired ORM, CLI, authentication, and security tooling, shipped as a set of focused <code>@kt/*</code> packages.
+  A fast, secure, full-stack Node.js web framework — SSR, routing, ORM, CLI, authentication, and security tooling, shipped as a set of focused <code>@kt/*</code> packages.
 </p>
 
 <p align="center">
@@ -50,17 +50,17 @@
 
 | Feature | Description |
 |---------|-------------|
-| **Next.js-style SSR** | Server-side rendering with React, layouts, partials, and file-based routing via `@kt/view` and `@kt/compiler` (`.ktx` reactivity macros). |
-| **Laravel-inspired ORM** | Active-record `Model`, fluent query builder, migrations, seeders, and parameterized queries via `@kt/orm`. |
-| **Full-featured CLI** | `new`, `serve`, `build`, and `make:*` scaffolding commands (`kt` binary) via `@kt/cli`. |
-| **Authentication** | JWT access + refresh tokens, opaque tokens, PBKDF2 password hashing, RBAC, password reset & email verification via `@kt/auth`. |
+| **SSR & routing** | React server-side rendering with layouts, partials, and file-based routing via `@kt/view` and `@kt/compiler` (`.ktx` reactivity macros). |
+| **ORM** | Active-record `Model`, fluent query builder, migrations, and seeders via `@kt/orm`. |
+| **CLI** | `new`, `serve`, `build`, and `make:*` scaffolding commands (`kt` binary) via `@kt/cli`. |
+| **Authentication** | JWT access + refresh tokens, opaque tokens, password hashing, RBAC, password reset & email verification via `@kt/auth`. |
 | **Security-first** | CSRF, CORS, rate limiting, secure headers, TOTP, signing, trusted-proxy gating, and production error masking via `@kt/security`. |
 | **Sessions** | Encrypted signed cookies and server-side session stores via `@kt/session`. |
 | **Caching** | In-memory store with Redis adapter and tag-based invalidation via `@kt/cache`. |
 | **Validation** | Schema validation for requests and forms via `@kt/validation`. |
 | **Mail** | Pluggable mail transports and `Mailable` classes via `@kt/mail`. |
 | **SEO** | Meta tags, Open Graph, JSON-LD, sitemap, and `robots.txt` via `@kt/seo`. |
-| **Serverless** | AWS Lambda, Vercel, Netlify, Cloudflare, and GCF adapters via `@kt/serverless`. |
+| **Deployment** | AWS Lambda, Vercel, Netlify, Cloudflare, and GCF adapters via `@kt/serverless`. |
 | **Reactive runtime** | Fine-grained signals, effects, and a `.ktx` compiler with HMR via `@kt/runtime` and `@kt/vite-plugin`. |
 | **Typed config** | Env-based typed configuration loading via `@kt/config`. |
 | **Structured logging** | JSON logging with request IDs via `@kt/logger`. |
@@ -79,7 +79,7 @@ Kt is a monorepo of focused, independently-versioned packages under the `@kt` sc
 | [`@kt/view`](packages/view) | React SSR rendering, layouts, partials, error pages |
 | [`@kt/orm`](packages/orm) | Active-record Model, fluent query builder, migrations, seeders |
 | [`@kt/auth`](packages/auth) | JWT sessions, RBAC, password reset, email verification |
-| [`@kt/policy`](packages/policy) | Laravel-style Gate and resource policies |
+| [`@kt/policy`](packages/policy) | Gate and resource policies |
 | [`@kt/session`](packages/session) | Encrypted signed cookies and server-side stores |
 | [`@kt/security`](packages/security) | CSRF, CORS, rate limiting, secure headers, TOTP, signing |
 | [`@kt/cache`](packages/cache) | Memory store with Redis adapter, tag invalidation |
@@ -209,7 +209,7 @@ await auth.register({ email, password });
 const tokens = await auth.login({ email, password });
 ```
 
-JWT access + refresh tokens, opaque password-reset/email-verification tokens, PBKDF2-HMAC-SHA256 password hashing, RBAC, and storage-agnostic adapters. Scaffold with `kt make:auth <Controller>`.
+JWT access + refresh tokens, opaque password-reset/email-verification tokens, password hashing, RBAC, and storage-agnostic adapters. Scaffold with `kt make:auth <Controller>`.
 
 ### CLI (`@kt/cli`)
 
@@ -285,7 +285,7 @@ Please read [AUDIT_REPORT.md](AUDIT_REPORT.md) and the existing package conventi
 
 ## 📄 License
 
-[MIT](LICENSE)
+[Kt License](LICENSE)
 
 ---
 
@@ -297,5 +297,5 @@ Please read [AUDIT_REPORT.md](AUDIT_REPORT.md) and the existing package conventi
 
 <p align="center">
   Built with ❤️ by <strong>ranieshita813-debug</strong><br>
-  © 2026 Kt Framework — MIT Licensed
+  © 2026 Kt Framework
 </p>

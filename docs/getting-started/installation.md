@@ -1,3 +1,8 @@
+---
+title: Installation
+description: Install and set up a Kt application.
+---
+
 # Installation & Setup
 
 ## System Requirements

@@ -1,3 +1,8 @@
+---
+title: API Reference
+description: API reference for @kt/* packages.
+---
+
 # API Reference
 
 ## @kt/core

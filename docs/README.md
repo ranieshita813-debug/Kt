@@ -1,3 +1,8 @@
+---
+title: Documentation
+description: Welcome to the Kt documentation.
+---
+
 # Kt Framework Documentation
 
 Welcome to the Kt documentation! Kt is a fast, secure, full-stack Node.js web framework built for large-scale projects.

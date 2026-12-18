@@ -1,3 +1,8 @@
+---
+title: Sessions
+description: Encrypted, signed session cookies.
+---
+
 # Sessions
 
 Kt provides encrypted, signed session cookies using Web Crypto (AES-GCM + HMAC-SHA256).

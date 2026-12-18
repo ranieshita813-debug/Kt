@@ -4,8 +4,8 @@ const posts = [
     {
         id: 1,
         title: 'Getting Started with Kt Framework',
-        excerpt: 'Learn how to build fast, secure full-stack applications with Kt — combining Next.js SSR and Laravel-inspired ORM/CLI.',
-        content: '<p>Kt Framework is designed for large-scale projects. It combines the best ideas from Next.js (SSR, file-based routing) and Laravel (Eloquent ORM, MVC structure, artisan CLI) into a single, cohesive, TypeScript-native framework.</p><p>Key features include server-side rendering with React, file-based routing, an Eloquent-inspired ORM with fluent query builder, and an artisan-like CLI for scaffolding.</p>',
+        excerpt: 'Learn how to build fast, secure full-stack applications with Kt.',
+        content: '<p>Kt Framework is designed for large-scale projects. It combines server-side rendering, file-based routing, an active-record ORM, and a scaffolding CLI into a single, cohesive, TypeScript-native framework.</p><p>Key features include server-side rendering with React, file-based routing, an ORM with fluent query builder and migrations, and a CLI for scaffolding.</p>',
         date: '2026-12-10',
         author: 'Kt Team'
     },

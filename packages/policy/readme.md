@@ -1,6 +1,6 @@
 # @kt/policy
 
-Authorization policies and gate for Kt (Laravel-style).
+Authorization policies and gate for Kt.
 
 ## Install
 

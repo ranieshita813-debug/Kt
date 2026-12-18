@@ -36,7 +36,7 @@
             '1': {
                 id: 1,
                 title: 'Getting Started with Kt Framework',
-                content: 'Kt Framework combines Next.js SSR and Laravel-inspired ORM/CLI into a single TypeScript-native framework.',
+                content: 'Kt Framework combines SSR, an ORM, and a CLI into a single TypeScript-native framework.',
                 date: '2026-12-10',
                 author: 'Kt Team'
             },

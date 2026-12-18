@@ -1,3 +1,8 @@
+---
+title: Security
+description: Secure-by-default headers, CSRF, CORS, rate limiting.
+---
+
 # Security
 
 Kt is **secure-by-default**. Every security feature is enabled unless explicitly disabled.

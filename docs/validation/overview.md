@@ -1,3 +1,8 @@
+---
+title: Validation
+description: Schema validation for requests and forms.
+---
+
 # Validation — `@kt/validation`
 
 Dependency-free schema validation for requests, forms, and configs. Works in

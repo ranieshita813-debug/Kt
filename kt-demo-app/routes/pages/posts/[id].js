@@ -4,7 +4,7 @@ const posts = {
     1: {
         id: 1,
         title: 'Getting Started with Kt Framework',
-        content: '<p>Kt Framework is designed for large-scale projects. It combines the best ideas from Next.js (SSR, file-based routing) and Laravel (Eloquent ORM, MVC structure, artisan CLI) into a single, cohesive, TypeScript-native framework.</p><p><strong>Key features:</strong></p><ul><li>⚡ SSR — React.js server-side rendering with streaming support</li><li>📁 File-based Routing — Auto-discover routes from pages/ directory</li><li>🗄️ Eloquent ORM — Active-record models, fluent query builder, migrations</li><li>🔧 Artisan CLI — kt new, kt serve, kt make:model, kt migrate, and more</li><li>🔒 Security by Default — CSRF, CORS, rate limiting, XSS prevention, SQL injection protection</li><li>🍪 Sessions — Encrypted, signed cookies with Web Crypto</li></ul>',
+        content: '<p>Kt Framework is designed for large-scale projects. It combines server-side rendering, file-based routing, an active-record ORM, and a scaffolding CLI into a single, cohesive, TypeScript-native framework.</p><p><strong>Key features:</strong></p><ul><li>⚡ SSR — React server-side rendering with streaming support</li><li>📁 File-based Routing — Auto-discover routes from pages/ directory</li><li>🗄️ ORM — Active-record models, fluent query builder, migrations</li><li>🔧 CLI — kt new, kt serve, kt make:model, kt migrate, and more</li><li>🔒 Security by Default — CSRF, CORS, rate limiting, XSS prevention, SQL injection protection</li><li>🍪 Sessions — Encrypted, signed cookies with Web Crypto</li></ul>',
         date: '2026-12-10',
         author: 'Kt Team'
     },

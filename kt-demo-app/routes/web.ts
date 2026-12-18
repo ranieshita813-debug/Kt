@@ -22,7 +22,7 @@ export const routes = (router: any) => {
   router.get('/api/posts/:id', (req, res) => {
     const id = req._params?.id;
     const posts: Record<string, any> = {
-      '1': { id: 1, title: 'Getting Started with Kt Framework', content: 'Kt Framework combines Next.js SSR and Laravel-inspired ORM/CLI into a single TypeScript-native framework.', date: '2026-12-10', author: 'Kt Team' },
+      '1': { id: 1, title: 'Getting Started with Kt Framework', content: 'Kt Framework combines SSR, an ORM, and a CLI into a single TypeScript-native framework.', date: '2026-12-10', author: 'Kt Team' },
       '2': { id: 2, title: 'SSR with React and Kt', content: 'Kt uses React.js for server-side rendering with streaming support for fast first paint.', date: '2026-12-09', author: 'Kt Team' },
       '3': { id: 3, title: 'Secure by Default', content: 'Kt is secure-by-default with CSRF, rate limiting, secure headers, and SQL injection protection.', date: '2026-12-08', author: 'Kt Team' },
     };

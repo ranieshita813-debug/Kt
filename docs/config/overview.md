@@ -1,3 +1,8 @@
+---
+title: Configuration
+description: Env-based typed configuration loading.
+---
+
 # Configuration
 
 Kt uses env-based typed configuration loaded from `config/*.ts` files.

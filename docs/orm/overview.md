@@ -1,6 +1,11 @@
+---
+title: ORM & Database
+description: Active-record models, query builder, migrations.
+---
+
 # ORM & Database
 
-Kt includes an Eloquent-inspired ORM with active-record models, fluent query builder, and migrations.
+Kt includes an active-record ORM with models, fluent query builder, and migrations.
 
 ## Defining a Model
 

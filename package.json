@@ -1,7 +1,7 @@
 {
   "name": "kt-framework",
   "version": "1.1.0",
-  "description": "Kt — fast, secure, full-stack Node.js web framework (Next.js SSR + Laravel ORM/CLI)",
+  "description": "Kt — fast, secure, full-stack Node.js web framework with SSR, ORM, CLI, authentication, and security tooling (@kt/* packages)",
   "private": true,
   "type": "module",
   "workspaces": [

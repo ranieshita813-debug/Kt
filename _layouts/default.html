@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    >
+    <title>
+      {% if page.title %}{{ page.title }} · {% endif %}Kt Docs
+    </title>
+    <meta
+      name="description"
+      content="{{ page.description | default: site.tagline }}"
+    >
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="{{ '/assets/logo.svg' | relative_url }}"
+    >
+    <link
+      rel="stylesheet"
+      href="{{ '/assets/css/style.css' | relative_url }}"
+    >
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    >
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    >
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    >
+    {% include head.html %}
+  </head>
+  <body class="docs-page">
+    <!-- Skip link -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Top nav -->
+    <header class="site-header">
+      <div class="header-container">
+        <a class="brand-link" href="{{ '/' | relative_url }}" aria-label="Kt home">
+          <img
+            class="brand-logo"
+            src="{{ '/assets/logo.svg' | relative_url }}"
+            alt="Kt logo"
+            width="32"
+            height="32"
+          >
+          <span class="brand-wordmark">Kt <span class="brand-version">Docs</span></span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+
+        <nav class="top-nav" id="top-nav">
+          <ul>
+            <li><a href="{{ '/' | relative_url }}">Home</a></li>
+            <li><a href="{{ '/docs/getting-started/introduction/' | relative_url }}">Docs</a></li>
+            <li><a href="https://github.com/ranieshita813-debug/Kt" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.npmjs.com/package/@kt/cli" target="_blank" rel="noopener">npm @kt/cli</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Sidebar + main -->
+    <div class="wrapper">
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-inner">
+          <div class="sidebar-brand">
+            <img
+              class="sidebar-logo"
+              src="{{ '/assets/logo.svg' | relative_url }}"
+              alt="Kt"
+              width="28"
+              height="28"
+            >
+            <span>Kt Docs</span>
+          </div>
+          {% include nav.html %}
+          <div class="sidebar-footer">
+            <p class="text-small text-muted">
+              v1.1.0 &middot; MIT
+            </p>
+            <a class="btn btn-outline btn-small btn-block" href="https://github.com/ranieshita813-debug/Kt" target="_blank" rel="noopener">
+              View on GitHub
+            </a>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-content" id="main-content" role="main">
+        <article class="content">
+          <header class="page-header">
+            <h1>{{ page.title }}</h1>
+            {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
+          </header>
+
+          {{ content }}
+
+          <footer class="page-footer">
+            <hr>
+            <p class="text-small text-muted">
+              Found an issue? <a href="https://github.com/ranieshita813-debug/Kt/issues/new" target="_blank" rel="noopener">Report it on GitHub</a>.
+            </p>
+          </footer>
+        </article>
+      </main>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <img
+            class="footer-logo"
+            src="{{ '/assets/logo.svg' | relative_url }}"
+            alt="Kt"
+            width="24"
+            height="24"
+          >
+          <span>Kt Framework</span>
+        </div>
+        <p class="footer-copy">
+          &copy; 2026 ranieshita813-debug. Licensed under MIT.
+        </p>
+        <div class="footer-links">
+          <a href="https://github.com/ranieshita813-debug/Kt">GitHub</a>
+          <a href="https://github.com/ranieshita813-debug/Kt/issues">Issues</a>
+          <a href="https://www.npmjs.com/package/@kt/cli">npm</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+  </body>
+</html>

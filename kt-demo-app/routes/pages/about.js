@@ -39,13 +39,13 @@ export default (async (_req, res)=>{
                                 children: "File-based routing"
                             }),
                             /*#__PURE__*/ _jsx("li", {
-                                children: "Eloquent-inspired ORM"
+                                children: "Active-record ORM"
                             }),
                             /*#__PURE__*/ _jsx("li", {
                                 children: "Secure-by-default headers, CSRF, and sessions"
                             }),
                             /*#__PURE__*/ _jsx("li", {
-                                children: "Artisan-like CLI"
+                                children: "Kt CLI"
                             }),
                             /*#__PURE__*/ _jsx("li", {
                                 children: "Custom error pages with the default error UI"

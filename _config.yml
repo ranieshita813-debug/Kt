@@ -1,0 +1,98 @@
+title: Kt
+tagline: Fast, secure, full-stack Node.js web framework
+description: >-
+  Kt is a fast, secure, full-stack Node.js web framework with SSR, routing,
+  ORM, CLI, authentication, and security tooling, shipped as a set of focused
+  @kt/* packages.
+url: "https://ranieshita813-debug.github.io"
+baseurl: "/Kt"
+repository: ranieshita813-debug/Kt
+
+author:
+  name: ranieshita813-debug
+  email: ranieshita813@gmail.com
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+theme: null
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - package-lock.json
+  - package.json
+  - build.mjs
+  - tsconfig*.json
+  - vitest*.config.*
+  - AUDIT_REPORT.md
+  - DECISIONS.md
+
+# Collections
+collections:
+  docs:
+    output: true
+    permalink: /:collection/:path/
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "docs"
+    values:
+      layout: "default"
+      section: docs
+
+# Navigation
+navigation:
+  - label: Getting Started
+    items:
+      - title: Introduction
+        url: /docs/getting-started/introduction/
+      - title: Installation
+        url: /docs/getting-started/installation/
+      - title: Quickstart
+        url: /docs/getting-started/quickstart/
+  - label: Core
+    items:
+      - title: Routing
+        url: /docs/routing/
+      - title: Views / SSR
+        url: /docs/views/
+      - title: ORM
+        url: /docs/orm/
+      - title: Configuration
+        url: /docs/config/
+      - title: Validation
+        url: /docs/validation/
+  - label: Ecosystem
+    items:
+      - title: Authentication
+        url: /docs/auth/  # placeholder
+      - title: Security
+        url: /docs/security/
+      - title: Sessions
+        url: /docs/session/
+      - title: Caching
+        url: /docs/cache/
+      - title: Mail
+        url: /docs/mail/
+      - title: SEO
+        url: /docs/seo/  # placeholder
+  - label: Deployment
+    items:
+      - title: Deployment
+        url: /docs/deployment/
+  - label: CLI
+    items:
+      - title: CLI Reference
+        url: /docs/cli/
+  - label: API Reference
+    items:
+      - title: API Reference
+        url: /docs/api-reference/

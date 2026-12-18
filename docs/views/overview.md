@@ -1,3 +1,8 @@
+---
+title: Views & SSR
+description: Server-side rendering with React in Kt.
+---
+
 # Views & SSR
 
 Kt uses **React.js** for server-side rendering (SSR), providing fast first-paint and streaming support.
